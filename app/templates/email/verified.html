@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact verified</title>
+</head>
+<body style="margin:0; padding:0; background:#f4f6f8; font-family:Arial,sans-serif; color:#263238;">
+    <div style="max-width:560px; margin:40px auto; background:#ffffff; border-radius:12px; overflow:hidden;">
+        <div style="background:#1f6f57; padding:28px; text-align:center; color:white;">
+            <h1 style="margin:0; font-size:24px;">Verification Successful!</h1>
+        </div>
+
+        <div style="padding:32px;">
+            <h2>Hello {{ username }},</h2>
+
+            <p>Your contact information has been successfully verified.</p>
+
+            <div style="margin:28px 0; padding:20px; background:#f0f7f4; border-radius:8px; text-align:center;">
+                <div style="font-size:40px; color:#1f6f57;">&#10003;</div>
+                <strong style="color:#1f6f57;">Verified</strong>
+            </div>
+
+            <p><strong>Contact:</strong> {{ contact_value }}</p>
+            <p><strong>Verified at:</strong> {{ verified_at }}</p>
+
+            <p>If you did not perform this action, please contact our support team.</p>
+
+            <p style="margin-top:32px;">Regards,<br><strong>{{ app_name }} Team</strong></p>
+        </div>
+
+        <div style="padding:18px; background:#f4f6f8; text-align:center; color:#78909c; font-size:12px;">
+            This is an automated message. Please do not reply.
+        </div>
+    </div>
+</body>
+</html>
